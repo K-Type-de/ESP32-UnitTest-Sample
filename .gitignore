@@ -1,0 +1,6 @@
+.vscode/settings.json
+build/
+unity-app/__pycache__/
+unity-app/.pytest_cache/
+unity-app/build/
+unity-app/test.xml/
