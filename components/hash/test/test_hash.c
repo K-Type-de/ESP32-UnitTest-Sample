@@ -19,10 +19,10 @@ static void setup(void)
     memset(actual_hash, 0, sizeof(actual_hash));
 }
 
-TEST_CASE("Output buffer to small", "[hash]")
+TEST_CASE("Output buffer too small", "[hash]")
 {
     setup();
-    bool output_size = 31; // 1 byte to small
+    bool output_size = 31; // 1 byte too small
     bool result = hash_sha256(data, sizeof(data), actual_hash, output_size);
     TEST_ASSERT_FALSE(result);
 }
